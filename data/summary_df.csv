@@ -1,0 +1,97 @@
+config_local_id,sheet,underflow_opening_mm,vortex_finder_mm,pressure_bar,data_type,metric,value,config_id
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Total efficiency (Underflow),0.202053,1
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Liquid ratio,0.136467,1
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Reduced total efficiency,0.07595077431898956,1
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Reduced total efficiency (Overflow),0.9240492256810104,1
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Feed flow (kg/s),0.296045,1
+1,Configurations 1-2,3.0,6.0,3.0,Predicted,Mean diameter Reduction,0.04880675619182446,1
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Total efficiency (Underflow),0.188259,2
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Liquid ratio,0.137466,2
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Reduced total efficiency,0.05888811339610961,2
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Reduced total efficiency (Overflow),0.9411118866038903,2
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Feed flow (kg/s),0.355625,2
+2,Configurations 1-2,3.0,6.0,4.0,Predicted,Mean diameter Reduction,0.049280652269416476,2
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Total efficiency (Underflow),0.347832,3
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Liquid ratio,0.282392,3
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Reduced total efficiency,0.09119184847437597,3
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Reduced total efficiency (Overflow),0.908808151525624,3
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Feed flow (kg/s),0.296483,3
+1,Configurations 3-9,5.0,6.0,3.0,Predicted,Mean diameter Reduction,0.10254609673985064,3
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Total efficiency (Underflow),0.398506,4
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Liquid ratio,0.286351,4
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Reduced total efficiency,0.15715708982987436,4
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Reduced total efficiency (Overflow),0.8428429101701256,4
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Feed flow (kg/s),0.637631,4
+2,Configurations 3-9,5.0,6.0,10.0,Predicted,Mean diameter Reduction,0.1764698850550642,4
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Total efficiency (Underflow),0.41425,5
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Liquid ratio,0.286459,5
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Reduced total efficiency,0.1790941235331957,5
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Reduced total efficiency (Overflow),0.8209058764668042,5
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Feed flow (kg/s),0.795201,5
+3,Configurations 3-9,5.0,6.0,15.0,Predicted,Mean diameter Reduction,0.2159105586613723,5
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Total efficiency (Underflow),0.358883,6
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Liquid ratio,0.28346,6
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Reduced total efficiency,0.10525999944176183,6
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Reduced total efficiency (Overflow),0.8947400005582382,6
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Feed flow (kg/s),0.364145,6
+4,Configurations 3-9,5.0,6.0,4.0,Predicted,Mean diameter Reduction,0.11999415822955402,6
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Total efficiency (Underflow),0.406679,7
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Liquid ratio,0.286414,7
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Reduced total efficiency,0.16853609796156316,7
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Reduced total efficiency (Overflow),0.8314639020384369,7
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Feed flow (kg/s),0.724225,7
+5,Configurations 3-9,5.0,6.0,12.5,Predicted,Mean diameter Reduction,0.1913405267560591,7
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Total efficiency (Underflow),0.436274,8
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Liquid ratio,0.287403,8
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Reduced total efficiency,0.20891331285425,8
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Reduced total efficiency (Overflow),0.79108668714575,8
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Feed flow (kg/s),0.998917,8
+6,Configurations 3-9,5.0,6.0,20.0,Predicted,Mean diameter Reduction,0.23488137173944842,8
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Total efficiency (Underflow),0.452154,9
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Liquid ratio,0.288004,9
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Reduced total efficiency,0.2305490480283597,9
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Reduced total efficiency (Overflow),0.7694509519716403,9
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Feed flow (kg/s),1.14952,9
+7,Configurations 3-9,5.0,6.0,30.0,Predicted,Mean diameter Reduction,0.24748081063971103,9
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Total efficiency (Underflow),0.184297,10
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Liquid ratio,0.0801167,10
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Reduced total efficiency,0.1132538225229222,10
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Reduced total efficiency (Overflow),0.8867461774770778,10
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Feed flow (kg/s),1.15735,10
+1,Configurations 10-13,2.0,6.0,30.0,Predicted,Mean diameter Reduction,0.08636044758590028,10
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Total efficiency (Underflow),0.529041,11
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Liquid ratio,0.371335,11
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Reduced total efficiency,0.25085856537265466,11
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Reduced total efficiency (Overflow),0.7491414346273453,11
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Feed flow (kg/s),1.16241,11
+2,Configurations 10-13,6.0,6.0,30.0,Predicted,Mean diameter Reduction,0.3004481665828228,11
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Total efficiency (Underflow),0.629355,12
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Liquid ratio,0.48868,12
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Reduced total efficiency,0.27512125479152,12
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Reduced total efficiency (Overflow),0.72487874520848,12
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Feed flow (kg/s),1.13598,12
+3,Configurations 10-13,6.0,4.5,30.0,Predicted,Mean diameter Reduction,0.3425195634609438,12
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Total efficiency (Underflow),0.870507,13
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Liquid ratio,0.802874,13
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Reduced total efficiency,0.34309527916155175,13
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Reduced total efficiency (Overflow),0.6569047208384482,13
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Feed flow (kg/s),1.00664,13
+4,Configurations 10-13,6.0,2.0,30.0,Predicted,Mean diameter Reduction,0.4015797516890469,13
+1,Scaleup,6.0,2.0,30.0,Predicted,Total efficiency (Underflow),0.870507,14
+1,Scaleup,6.0,2.0,30.0,Predicted,Liquid ratio,0.802874,14
+1,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency,0.34309527916155175,14
+1,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency (Overflow),0.6569047208384482,14
+1,Scaleup,6.0,2.0,30.0,Predicted,Feed flow (kg/s),1.00664,14
+1,Scaleup,6.0,2.0,30.0,Predicted,Mean diameter Reduction,0.4015797516890469,14
+2,Scaleup,6.0,2.0,30.0,Predicted,Total efficiency (Underflow),0.887437,15
+2,Scaleup,6.0,2.0,30.0,Predicted,Liquid ratio,0.817313,15
+2,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency,0.38384778336718023,15
+2,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency (Overflow),0.6161522166328197,15
+2,Scaleup,6.0,2.0,30.0,Predicted,Feed flow (kg/s),10.0664,15
+2,Scaleup,6.0,2.0,30.0,Predicted,Mean diameter Reduction,0.37878113479917347,15
+3,Scaleup,6.0,2.0,30.0,Predicted,Total efficiency (Underflow),0.887466,16
+3,Scaleup,6.0,2.0,30.0,Predicted,Liquid ratio,0.817744,16
+3,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency,0.38254982003335947,16
+3,Scaleup,6.0,2.0,30.0,Predicted,Reduced total efficiency (Overflow),0.6174501799666405,16
+3,Scaleup,6.0,2.0,30.0,Predicted,Feed flow (kg/s),100.664,16
+3,Scaleup,6.0,2.0,30.0,Predicted,Mean diameter Reduction,0.35438834894419596,16

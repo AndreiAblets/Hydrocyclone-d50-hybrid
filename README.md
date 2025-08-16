@@ -1,12 +1,12 @@
 # Hydrocyclone d50 Hybrid
 
-**Purpose.** Learn a physics-informed hybrid model of the hydrocyclone partition curve and the cut size $d_{50}$, then produce advisory setpoints for a target $d_{50}^\*$. Input is a set of CSV files extracted from a public hydrocyclone dataset; output is a fully reproducible set of CSV reports and a serialized best model.
+Learn a physics-informed hybrid model of the hydrocyclone partition curve and the cut size $d_{50}$, then produce advisory setpoints for a target $d_{50}^\*$. Input is a set of CSV files extracted from a public hydrocyclone dataset; output is a fully reproducible set of CSV reports and a serialized best model.
 
 ## Data
 
 Source dataset (public, CC BY 4.0):
 **Hydrocyclone performance for bentonite clay purification**, Mendeley Data, Version 2 — AKW RWK-42L hydrocyclone; experimental and numerical results including granulometric and global efficiencies, particle volume fraction, liquid ratio, feed flow; plus a water–air transient simulation note. 
-Link: [https://data.mendeley.com/datasets/vt3hthxstk/2](https://data.mendeley.com/datasets/vt3hthxstk/2)
+[https://data.mendeley.com/datasets/vt3hthxstk/2](https://data.mendeley.com/datasets/vt3hthxstk/2)
 
 **What is in `data/`:**
 
@@ -27,12 +27,6 @@ Link: [https://data.mendeley.com/datasets/vt3hthxstk/2](https://data.mendeley.co
 * **Monotonicity.** Post-hoc isotonic regression per configuration preserves the physically expected increase in underflow fraction with particle size.
 * **d50 & Uncertainty.** $d_{50}$ is computed from the monotone curve; bootstrap CIs per configuration are reported with explicit censoring if the curve never crosses 0.5 within the observed size range.
 
-## Validation
-
-**GroupKFold** by configuration $(\text{apex\_mm},\text{vortex\_mm},\text{pressure\_bar})$. Reported:
-
-* **Ablations:** Logistic-only; Hybrid (no isotonic); Hybrid (+ isotonic) with GBR / ExtraTrees / HistGB.
-* **Metrics:** mean RMSE ± 95% bootstrap CI and median RMSE.
 
 ## Outputs (CSV, under `out/`)
 
